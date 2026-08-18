@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro_search",
+  "source_file": "all_functions.sas",
+  "source_blob_sha": "dd89d9ce7e691f21c821c94b08a2ad48f4e2b0c2",
+  "source_commit": "b9e21e9974169ad69999ea5687f2652ee7bdad4e",
+  "notes": "The %search macro plus its call %search(index,3), unmodified from the source file. Seeded a small inline diamonds dataset (same schema) including an index=3 row so the WHERE index=\"&x\" filter has a real match to find."
+}

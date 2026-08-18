@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T19:38:11.813738+00:00",
+  "_captured_run_id": "r_9d1044e761df469ba4f3aad5bf943659",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote diamonds (2 rows, 11 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

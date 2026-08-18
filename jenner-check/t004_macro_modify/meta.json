@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_modify",
+  "source_file": "all_functions.sas",
+  "source_blob_sha": "dd89d9ce7e691f21c821c94b08a2ad48f4e2b0c2",
+  "source_commit": "b9e21e9974169ad69999ea5687f2652ee7bdad4e",
+  "notes": "The %modify macro (a MODIFY ... WHERE in-place update) plus its call, unmodified from the source file. Seeded a small inline diamonds dataset with an index=1 row so MODIFY has a real record to update. Exercises the in-place update path end to end; the positional-argument shuffling in the observed output (x/price landing in unexpected columns) is the macro's own call-signature order in the source, not something introduced here."
+}

@@ -1,0 +1,5 @@
+
+  Obs  index  carat   cut  color  clarity  depth  table  price     x     y     z
+-----  -----  -----  ----  -----  -------  -----  -----  -----  ----  ----  ----
+    1      3   0.23  Good  E      VS1       56.9     65    327  4.05  4.07  2.31
+

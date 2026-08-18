@@ -1,0 +1,26 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.diamonds
+Observations:  20
+Variables:     11
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  carat      Num      8          
+  2  clarity   Char      8          
+  3  color     Char      8          
+  4  cut       Char      8          
+  5  depth      Num      8          
+  6  index      Num      8          
+  7  price      Num      8          
+  8  table      Num      8          
+  9  x          Num      8          
+ 10  y          Num      8          
+ 11  z          Num      8          
+
+-------------------------------------------------------------------------------
+

@@ -1,0 +1,6 @@
+
+  Obs  index  carat      cut  color  clarity  depth  table  price     x     y     z
+-----  -----  -----  -------  -----  -------  -----  -----  -----  ----  ----  ----
+    1      1    0.3  premium  N      X3        12.3     43   34.1   294  1.23  5.21
+    2      2   0.21  Premium  E      SI1       59.8     61    326  3.89  3.84  2.31
+
