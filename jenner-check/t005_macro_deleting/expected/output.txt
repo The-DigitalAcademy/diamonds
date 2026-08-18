@@ -1,0 +1,6 @@
+
+  Obs  index  carat    cut  color  clarity  depth  table  price     x     y     z
+-----  -----  -----  -----  -----  -------  -----  -----  -----  ----  ----  ----
+    1      1   0.23  Ideal  E      SI2       61.5     55    326  3.95  3.98  2.43
+    2      3   0.23  Good   E      VS1       56.9     65    327  4.05  4.07  2.31
+

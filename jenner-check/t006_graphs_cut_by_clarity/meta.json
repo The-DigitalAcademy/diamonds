@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_graphs_cut_by_clarity",
+  "source_file": "graphs.sas",
+  "source_blob_sha": "d44a28127e000e07cae127a0ff9635cf6d10222d",
+  "source_commit": "b9e21e9974169ad69999ea5687f2652ee7bdad4e",
+  "notes": "Third proc sgplot block from graphs.sas (grouped horizontal bar: cut vs. price, grouped by clarity) — a distinct technique (hbar + group=, xaxis valuesrotate, label) from the t001 vbar chart. Original FILENAME pointed at a hardcoded SAS Studio path; replaced with an inline DATALINES block carrying the same 11-column schema."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_graphs_price_by_color",
+  "source_file": "graphs.sas",
+  "source_blob_sha": "d44a28127e000e07cae127a0ff9635cf6d10222d",
+  "source_commit": "b9e21e9974169ad69999ea5687f2652ee7bdad4e",
+  "notes": "First proc sgplot block from graphs.sas (color vs. price bar chart). Original FILENAME pointed at a hardcoded SAS Studio path (/home/u62783591/sasuser.v94/diamonds _clean.csv); replaced with an inline DATALINES block carrying the same 11-column schema (index, carat, cut, color, clarity, depth, table, price, x, y, z) using classic diamonds-dataset sample rows. PROC SGPLOT logic and title text are unmodified."
+}

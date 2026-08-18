@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_deleting",
+  "source_file": "all_functions.sas",
+  "source_blob_sha": "dd89d9ce7e691f21c821c94b08a2ad48f4e2b0c2",
+  "source_commit": "b9e21e9974169ad69999ea5687f2652ee7bdad4e",
+  "notes": "The %deleting macro plus its call %deleting(2), unmodified from the source file. Seeded a small inline diamonds dataset with an index=2 row so the conditional DELETE removes a real record; added a trailing PROC PRINT (absent after this call in the original) so the bundle's captured run shows the result."
+}

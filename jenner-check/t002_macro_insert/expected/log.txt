@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA diamonds
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote diamonds (3 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_diamond
+
+
+NOTE: Wrote new_diamond (1 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA diamonds
+
+
+NOTE: Read 3 rows from diamonds.
+NOTE: Read 1 rows from new_diamond.
+NOTE: Wrote diamonds (4 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=diamonds
+
+NOTE: PROC PRINT completed: 4 observations printed, 11 variables

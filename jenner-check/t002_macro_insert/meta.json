@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_insert",
+  "source_file": "all_functions.sas",
+  "source_blob_sha": "dd89d9ce7e691f21c821c94b08a2ad48f4e2b0c2",
+  "source_commit": "b9e21e9974169ad69999ea5687f2652ee7bdad4e",
+  "notes": "The %insert macro plus its call, unmodified from the source file. Original relied on a 'diamonds' dataset already loaded from a hardcoded SAS Studio path; seeded a small inline DATALINES block with the same 11-column schema so the macro's SET diamonds new_diamond append is exercised end to end."
+}
